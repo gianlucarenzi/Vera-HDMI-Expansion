@@ -164,13 +164,18 @@ PDFOUTPUT=${PCBNAME}.pdf
 XSLTPROC=$(which xsltproc)
 PYTHON3=$(which python3)
 
-ARGS_NUM=$#
-# Lanciare con la versione del PCB!!
-
-if [ ${ARGS_NUM} -lt 1 ]; then
-	echo "Need the PCB Version!"
+# La revisione del PCB e' il Rev del titolo dello schematico: uguale in tutti i
+# fogli e nel PCB. tools/set_revision.py controlla che coincidano e si ferma
+# se no; per cambiarla si lancia tools/set_revision.py X.Y (con KiCad chiuso).
+# Come argomento si puo' ancora passare la versione, ma deve essere quella
+# del progetto: uno zip v1.2 non puo' uscire da un PCB che dice 1.1.
+PCBVER=$(${PYTHON3} tools/set_revision.py --get) || exit 1
+if [ $# -ge 1 ] && [ "$1" != "${PCBVER}" ]; then
+	echo "ERROR: version $1 asked, but the revision of the project is ${PCBVER}."
+	echo "Run tools/set_revision.py $1 first, or run output_job.sh without arguments."
 	exit 1
 fi
+echo "PCB revision: ${PCBVER}"
 
 # Need KiCAD CLI from a v7+ version installed
 KICADCLI=$(which kicad-cli)
@@ -181,8 +186,6 @@ if [ "${KICADCLI}" == "" ]; then
 	exit 1
 fi
 
-# La versione e' il primo argomento
-PCBVER=$1
 PCBNAMEOUT=${PCBNAMEOUT}-v${PCBVER}
 
 # kicadcli (utilities/kicadcli): command line tool for the KiCad 5 schematic
@@ -347,6 +350,14 @@ else
 	# as before (e.g. Debian 11 without FreeCAD): the build goes on without it
 	echo "Warning: no kicad-cli, nor FreeCAD and Xvfb: no VRML file."
 fi
+
+# Screenshots of the 3D board, from the PCB as saved, with kicad-cli:
+# images/${PCBNAME}-TOP.png and -BOTTOM.png (top and bottom, orthographic) and
+# images/${PCBNAME}.png (perspective, the only raytraced one: about 1-2 minutes).
+# tools/render_views.py frames the perspective view by itself, so a longer or
+# shorter PCB needs no adjustment. The 3D models come from KISYS3DMOD and KILIBPATH.
+echo "Creating the 3D images (top, bottom, perspective)"
+KISYS3DMOD=${KICAD5_3DMODELS} KICADCLI=${KICADCLI} ${PYTHON3} tools/render_views.py ${PCBNAME}.kicad_pcb images/${PCBNAME} --size 1360x600 || { echo "Error on creating the 3D images."; exit 1; }
 
 # Remove the existing
 rm ${PCBNAMEOUT}.zip 2>/dev/null
