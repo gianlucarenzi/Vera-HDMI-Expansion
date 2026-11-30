@@ -11,8 +11,8 @@
 
   (page A4)
   (title_block
-    (date 2025-10-24)
-    (rev 1.1)
+    (date 2026-11-30)
+    (rev 1.2)
     (company RetroBitLab)
     (comment 1 "Gianluca Renzi")
   )
@@ -38052,7 +38052,7 @@
   (gr_line (start 90.58 171.91) (end 90.58 190.91) (layer Eco1.User) (width 0.2))
   (gr_line (start 109.58 169.91) (end 92.58 169.91) (layer Eco1.User) (width 0.2))
   (gr_line (start 111.58 191.41) (end 111.58 171.91) (layer Eco1.User) (width 0.2))
-  (gr_text "PCB V1.1" (at 86.68 44.51 90) (layer F.Cu)
+  (gr_text "PCB V1.2" (at 86.68 44.51 90) (layer F.Cu)
     (effects (font (size 1.5 1.5) (thickness 0.3)))
   )
   (gr_text "in memoriam A.S. - G.D." (at 131.93 30.61) (layer B.SilkS)

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="D">
   <design>
-    <source>/home/debian/Progetti/ATARI/Vera-HDMI-Expansion/VERA-HDMI-Expansion.sch</source>
-    <date>Sun 15 Nov 2026 12:10:56 PM CET</date>
+    <source>/home/gianluca/Progetti-CVS/ATARI/vera-hdmi-expansion/VERA-HDMI-Expansion.sch</source>
+    <date>Mon 30 Nov 2026 11:11:41 AM CET</date>
     <tool>kicadcli 1.2 (KiCad 5 legacy schematic, pcbnew 5)</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>VERA HDMI Card</title>
         <company>RetroBitLab</company>
-        <rev>1.1</rev>
-        <date>2026-11-04</date>
+        <rev>1.2</rev>
+        <date>2026-11-30</date>
         <source>VERA-HDMI-Expansion.sch</source>
         <comment number="1" value="Gianluca Renzi"/>
         <comment number="2" value=""/>
@@ -1145,31 +1145,31 @@
   </libparts>
   <libraries>
     <library logical="CCAP0603">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/CCAP0603.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/CCAP0603.lib</uri>
     </library>
     <library logical="CCAP0805">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/CCAP0805.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/CCAP0805.lib</uri>
     </library>
     <library logical="CLED0805">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/CLED0805.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/CLED0805.lib</uri>
     </library>
     <library logical="CRES0603">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/CRES0603.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/CRES0603.lib</uri>
     </library>
     <library logical="CRES0805">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/CRES0805.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/CRES0805.lib</uri>
     </library>
     <library logical="Connector">
-      <uri>/home/debian/.cache/kicad5/library/Connector.lib</uri>
+      <uri>/usr/share/kicad/library/Connector.lib</uri>
     </library>
     <library logical="Mechanical">
-      <uri>/home/debian/.cache/kicad5/library/Mechanical.lib</uri>
+      <uri>/usr/share/kicad/library/Mechanical.lib</uri>
     </library>
     <library logical="RetroBitLab">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/RetroBitLab.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/RetroBitLab.lib</uri>
     </library>
     <library logical="TCAP3528">
-      <uri>/home/debian/Progetti/RetroBitLab-Library/TCAP3528.lib</uri>
+      <uri>/home/gianluca/Progetti/RetroBitLab-Library/TCAP3528.lib</uri>
     </library>
   </libraries>
   <nets>

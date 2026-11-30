@@ -7,8 +7,8 @@
       (title_block
         (title "VERA HDMI Card")
         (company RetroBitLab)
-        (rev 1.1)
-        (date 2026-11-04)
+        (rev 1.2)
+        (date 2026-11-30)
         (source VERA-HDMI-Expansion.sch)
         (comment (number 1) (value "Gianluca Renzi"))
         (comment (number 2) (value ""))

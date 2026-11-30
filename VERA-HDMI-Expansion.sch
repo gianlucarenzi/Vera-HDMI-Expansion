@@ -5,8 +5,8 @@ $Descr A4 11693 8268
 encoding utf-8
 Sheet 1 1
 Title "VERA HDMI Card"
-Date "2026-11-04"
-Rev "1.1"
+Date "2026-11-30"
+Rev "1.2"
 Comp "RetroBitLab"
 Comment1 "Gianluca Renzi"
 Comment2 ""
