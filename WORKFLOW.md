@@ -194,6 +194,10 @@ progetto. `<versione>` nei nomi dei file qui sotto è questa revisione.
 6. **BOM interattiva** con il plugin InteractiveHtmlBom e le impostazioni di
    `ibom.config.ini` (`generate_ibom.py`) → `BOM/ibom.html`, quella pubblicata
    su GitHub Pages;
+   subito dopo, le **immagini dei layer di rame** (`tools/render_layers.py`, con
+   gerbv, dai Gerber appena fatti): un PNG per layer, `images/<layer>-L<n>.png`,
+   con Edge.Cuts e Cmts.User sempre accesi e acceso solo quel layer; Cmts.User non
+   è un layer di produzione e si stampa dal PCB con `tools/plot_user_layer.py`;
 7. **PDF dello schematico** con eeplot → `VERA-HDMI-Expansion.pdf`;
 8. **scheda in 3D**: STEP con kicad2step (o kicad-cli), VRML con FreeCAD →
    `images/VERA-HDMI-Expansion.step` e `images/VERA-HDMI-Expansion.wrl`;

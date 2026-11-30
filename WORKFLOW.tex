@@ -341,6 +341,11 @@ e PCB non coincidono. \file{set\_revision.py -{}-check} mostra dove è scritta,
   \item \textbf{BOM interattiva} con il plugin InteractiveHtmlBom e le
         impostazioni di \file{ibom.config.ini} (\file{generate\_ibom.py})
         $\rightarrow$ \file{BOM/ibom.html}, quella pubblicata su GitHub Pages;
+        subito dopo, le \textbf{immagini dei layer di rame}
+        (\file{tools/render\_layers.py}, con gerbv, dai Gerber appena fatti): un PNG per
+        layer, \file{images/<layer>-L<n>.png}, con Edge.Cuts e Cmts.User sempre accesi e
+        acceso solo quel layer; Cmts.User non è un layer di produzione e si stampa dal PCB
+        con \file{tools/plot\_user\_layer.py};
   \item \textbf{PDF dello schematico} con eeplot $\rightarrow$
         \file{VERA-HDMI-Expansion.pdf};
   \item \textbf{scheda in 3D}: STEP con kicad2step (o kicad-cli), VRML con
