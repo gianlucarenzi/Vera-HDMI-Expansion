@@ -75,6 +75,29 @@ This repository contains all the necessary files for board production, including
   </tr>
 </table>
 
+### PCB Layers
+
+One image for each copper layer, made by `output_job.sh` from the Gerber files in `production/`: the board outline and `Cmts.User` are always on, then only that layer.
+
+<table align="center">
+  <tr>
+    <td align="center"><strong>Layer 1 - F.Cu</strong></td>
+    <td align="center"><strong>Layer 2 - In1.Cu</strong></td>
+  </tr>
+  <tr>
+    <td><img src="images/F.Cu-L1.png" alt="F.Cu, layer 1" width="400"></td>
+    <td><img src="images/In1.Cu-L2.png" alt="In1.Cu, layer 2" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Layer 3 - In2.Cu</strong></td>
+    <td align="center"><strong>Layer 4 - B.Cu</strong></td>
+  </tr>
+  <tr>
+    <td><img src="images/In2.Cu-L3.png" alt="In2.Cu, layer 3" width="400"></td>
+    <td><img src="images/B.Cu-L4.png" alt="B.Cu, layer 4" width="400"></td>
+  </tr>
+</table>
+
 ---
 
 ## 📜 License
